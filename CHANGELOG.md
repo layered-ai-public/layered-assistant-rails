@@ -306,4 +306,4 @@ Initial release.
 - Migrations generator (`layered:assistant:migrations`) to copy engine migrations into the host app
 - Polymorphic owner and subject associations for tying conversations to application records
 - Kamal deployment support
-- WCAG 2.2 Level AA accessibility
+- Accessibility work towards WCAG 2.2 AA

@@ -237,7 +237,7 @@ The engine renders inside `layered-ui-rails` layouts and uses only `l-ui-` class
 - **Locale**: en-GB unless a technical standard dictates otherwise.
 - **Ownership**: enforce via `scoped()` in controllers, not model validations.
 - **No bundler**: importmap only.
-- **Accessibility**: WCAG 2.2 AA - tables include `<caption>`, `scope="col"`/`scope="row"`, etc.
+- **Accessibility**: aim for WCAG 2.2 AA - tables include `<caption>`, `scope="col"`/`scope="row"`, etc.
 
 ## Common issues
 
