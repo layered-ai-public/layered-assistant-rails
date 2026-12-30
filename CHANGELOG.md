@@ -2,7 +2,11 @@
 
 All notable changes to this project will be documented in this file. This project follows [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.12.1] - 2026-12-30
+
+### Changed
+
+- The agent skill describes WCAG 2.2 AA as the target, and the README no longer has a WCAG badge
 
 ## [0.12.0] - 2026-11-16
 
